@@ -83,8 +83,8 @@ export const WorkHistory = ({}: {}) => {
                   </div>
 
                   <p className="text-foreground">
-                    UK-based online travel agent with ~500 employees, ~100 of
-                    those in the interal Product & Technology department.
+                    UK-based online travel agent where I worked on the booking
+                    funnel, and the App.
                   </p>
                 </Card>
               </article>
