@@ -17,14 +17,19 @@ import { SocialPreviewProject } from "./projects/SocialPreviewProject";
 export const Projects = ({}: {}) => {
   return (
     <>
-      <h2 className="text-2xl font-semibold tracking-tight mb-2">
-        My projects
-      </h2>
+      <h2 className="text-2xl font-semibold tracking-tight mb-2">Projects</h2>
 
       <p>
         I have an intrinsic drive to build things, and nine times out of ten,
         they end up being digital. So have a nosey, try things out, and explore
         as much or as little as you like!
+      </p>
+
+      <p>
+        <a href="https://github.com/helblinglilly" className="link">
+          GitHub
+        </a>{" "}
+        will show you everything as-is.
       </p>
 
       <div className="">
