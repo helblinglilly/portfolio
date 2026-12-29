@@ -5,6 +5,9 @@
   "compatibility_date": "2026-09-24",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "previews": {},
+  "build": {
+    "command": "npm run build:worker",
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",
