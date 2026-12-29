@@ -22,10 +22,11 @@ function Homepage() {
           <Projects />
         </section>
 
+        {/*
         <section className="min-w-0 flex-col gap-4">
           <Approach />
         </section>
-
+*/}
         <section>
           <Tools />
         </section>
